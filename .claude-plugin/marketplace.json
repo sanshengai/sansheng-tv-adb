@@ -1,14 +1,20 @@
 {
   "name": "sansheng-tv-adb-marketplace",
   "description": "叁笙's Android TV ADB debloat skill for Claude Code.",
-  "owner": { "name": "叁笙 (sansheng)", "email": "sandypoli@gmail.com" },
+  "owner": {
+    "name": "叁笙 (sansheng)",
+    "email": "sandypoli@gmail.com"
+  },
   "plugins": [
     {
       "name": "sansheng-tv-adb",
       "description": "Debloat an Android TV over ADB with an AI agent: brand-by-brand developer-mode entries, twelve safety gates, every step reversible. No root.",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "source": "./",
-      "author": { "name": "叁笙 (sansheng)", "email": "sandypoli@gmail.com" }
+      "author": {
+        "name": "叁笙 (sansheng)",
+        "email": "sandypoli@gmail.com"
+      }
     }
   ]
 }
